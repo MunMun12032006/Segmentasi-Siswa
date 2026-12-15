@@ -1,0 +1,62 @@
+{
+  "fitur": [
+    "math_score",
+    "reading_score",
+    "writing_score"
+  ],
+  "k": 3,
+  "label_map": {
+    "1": "Kemampuan Rendah",
+    "0": "Kemampuan Sedang",
+    "2": "Kemampuan Tinggi"
+  },
+  "urutan_segmen": [
+    "Kemampuan Rendah",
+    "Kemampuan Sedang",
+    "Kemampuan Tinggi"
+  ],
+  "profil": [
+    {
+      "segmen": "Kemampuan Rendah",
+      "math_score": 48.1,
+      "reading_score": 50.7,
+      "writing_score": 48.5,
+      "jumlah_siswa": 249,
+      "persen": 24.9
+    },
+    {
+      "segmen": "Kemampuan Sedang",
+      "math_score": 65.3,
+      "reading_score": 68.5,
+      "writing_score": 67.8,
+      "jumlah_siswa": 443,
+      "persen": 44.3
+    },
+    {
+      "segmen": "Kemampuan Tinggi",
+      "math_score": 81.7,
+      "reading_score": 85.1,
+      "writing_score": 84.2,
+      "jumlah_siswa": 308,
+      "persen": 30.8
+    }
+  ],
+  "metrik": {
+    "kmeans": {
+      "Silhouette (naik lebih baik)": 0.406,
+      "Davies-Bouldin (turun lebih baik)": 0.7923,
+      "Calinski-Harabasz (naik lebih baik)": 1398.4623
+    },
+    "agnes": {
+      "Silhouette (naik lebih baik)": 0.3737,
+      "Davies-Bouldin (turun lebih baik)": 0.8297,
+      "Calinski-Harabasz (naik lebih baik)": 1189.2657
+    }
+  },
+  "versi": {
+    "scikit-learn": "1.9.1",
+    "pandas": "3.0.6",
+    "numpy": "2.5.4",
+    "joblib": "1.6.0"
+  }
+}
