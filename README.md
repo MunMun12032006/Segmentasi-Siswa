@@ -12,8 +12,8 @@ Aplikasi Streamlit multipage untuk mengelompokkan siswa menjadi tiga segmen
 prediksi_segmen_siswa/
 ├── streamlit_app.py            # pengatur navigasi (file utama)
 ├── halaman_utama.py
-├── hal_1.py                    # EDA
-├── hal_2.py                    # prediksi segmen
+├── hal_eda.py                  # EDA
+├── hal_prediksi.py             # prediksi segmen
 ├── utils.py                    # fungsi bersama
 ├── model_klaster_siswa.pkl     # pipeline StandardScaler + K-Means
 ├── metadata_klaster.json       # nama segmen, profil, metrik evaluasi
